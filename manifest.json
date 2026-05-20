@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Web Cloner",
+  "version": "1.0.0",
+  "description": "Clona o HTML, CSS e JS da página atual e permite baixar tudo como um arquivo ZIP.",
+  "default_locale": "pt_BR",
+  "permissions": ["activeTab", "scripting", "downloads"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Web Cloner — clonar página atual",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

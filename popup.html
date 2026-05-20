@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Web Cloner</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Web Cloner</h1>
+      <p class="subtitle">Baixe HTML, CSS e JS da página atual</p>
+    </header>
+
+    <main>
+      <div class="options">
+        <label class="option">
+          <input type="checkbox" id="opt-html" checked />
+          <span>HTML</span>
+        </label>
+        <label class="option">
+          <input type="checkbox" id="opt-css" checked />
+          <span>CSS</span>
+        </label>
+        <label class="option">
+          <input type="checkbox" id="opt-js" checked />
+          <span>JS</span>
+        </label>
+        <label class="option">
+          <input type="checkbox" id="opt-images" />
+          <span>Imagens</span>
+        </label>
+      </div>
+
+      <button id="clone-btn" class="primary">Clonar e baixar (.zip)</button>
+
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+
+      <div id="progress-wrap" class="progress-wrap" hidden>
+        <div id="progress-bar" class="progress-bar"></div>
+      </div>
+    </main>
+
+    <footer>
+      <small>O download é gerado localmente. Nada é enviado para servidores externos.</small>
+    </footer>
+
+    <script src="lib/jszip.min.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
